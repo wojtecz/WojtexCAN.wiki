@@ -4,12 +4,19 @@ Płytka do Arduino Nano
 
 Połączenia na płytce z arduino:
 Arduino - MCP2515
+
 2 - INT
+
 13 - SCK
+
 11 - SI
+
 12 - SO
+
 10 - CS
+
 GND - GND
+
 5V - VCC
 
 <img width="400" height="400" alt="{768A5ABC-9088-4337-A814-8F0D806F235A}" src="https://github.com/user-attachments/assets/4d1f30a0-a109-478f-8fa2-8da23529813e" />
