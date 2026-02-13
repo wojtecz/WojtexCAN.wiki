@@ -1,0 +1,1 @@
+Płytka do połączenia MCP2515 wraz z mikrokontrolerem znajduje się w https://github.com/wojtecz/WojtexCAN/tree/main/PCB%20ARDUINO%20MCP2515. Zaś płytka w wersji do zamówienia znajduje się w https://github.com/wojtecz/WojtexCAN/tree/main/Pliki%20do%20zam%C3%B3wienia%20PCB.
