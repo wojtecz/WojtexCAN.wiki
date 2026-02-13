@@ -1,4 +1,6 @@
 
+<img width="1536" height="1024" alt="obraz" src="https://github.com/user-attachments/assets/1bc49297-a64d-4a07-8d6e-91ffa99fea23" />
+
 Struktura ramki
 ABBCCCCDDDEEEFFFGGGHHHIIIJJJKKKL
 
