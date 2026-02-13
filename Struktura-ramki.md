@@ -1,5 +1,6 @@
 
 <img width="878" height="283" alt="{2DE631F2-2DF6-46C5-A3B1-8479A7B08C5A}" src="https://github.com/user-attachments/assets/e3cbb42f-c06d-45d3-93bf-0a2396c325d2" />
+Obraz AI
 
 Struktura ramki
 ABBCCCCDDDEEEFFFGGGHHHIIIJJJKKKL
